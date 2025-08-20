@@ -9,8 +9,10 @@ This is the raw scan data that forms the basis of the 3D reconstruction.
 
 Break Booster Sample dicom slice:
 
-[sk.tiff](https://github.com/user-attachments/files/21903899/sk.tiff))
+<img width="1936" height="1936" alt="sk" src="https://github.com/user-attachments/assets/f8a5c34b-9bdd-4099-95c3-d8628d826feb" />
 
+
+[sk.tiff](https://github.com/user-attachments/files/21903947/sk.tiff)
 
 🎯 2. Segmentation (Region of Interest)
 
